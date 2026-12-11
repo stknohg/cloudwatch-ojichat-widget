@@ -13,6 +13,6 @@ require (
 	github.com/ikawaha/kagome.ipadic v1.1.2 // indirect
 	github.com/mattn/go-gimei v0.0.5 // indirect
 	github.com/miiton/kanaconv v1.1.1 // indirect
-	golang.org/x/text v0.43.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 )

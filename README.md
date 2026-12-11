@@ -15,13 +15,13 @@ sam build && sam deploy
 
 ### ビルド環境
 
-Go 1.27.3、SAM CLI 1.170.0の環境でビルドおよび動作確認しています。  
+Go 1.27.5、SAM CLI 1.175.0の環境でビルドおよび動作確認しています。  
 
 ```powershell
 PS C:\> go version
-go version go1.27.3 windows/amd64
+go version go1.27.5 windows/amd64
 PS C:\> sam --version
-SAM CLI, version 1.170.0
+SAM CLI, version 1.175.0
 ```
 
 ### デモ用ダッシュボード
